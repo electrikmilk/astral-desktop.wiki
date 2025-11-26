@@ -6,7 +6,7 @@ This primarily takes advantage of the colored blobs, which then give a sort of s
 
 ## Raises
 
-This is technically something that transitions into a surface, but an element with this class will turn into a surface and be embossed when active.
+This is technically something that transitions into a surface, but an element with this class will turn into a surface when hovered, and be embossed when active.
 
 ## Effects
 
