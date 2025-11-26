@@ -21,6 +21,7 @@ Forward slashes are automatically trimmed from the input. A forward slash is aut
 ## Missing features
 
 - [ ] ANSI escape sequence formatting
+- [ ] Windows & Linux specific prefix (current user, machine name, shell name). This should work on Unix-based systems, but hasn't been tested on anything other than macOS, which is BSD-based.
 
 ## Everything else
 
