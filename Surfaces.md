@@ -18,7 +18,7 @@ A surface can be curved into a circle.
 
 ### Shine
 
-If the surface contrast (or brightness in dark mode) should change on hover. If the surface can be interacted with, this effect should be applied.
+If the surface contrast (or brightness in dark mode) should change on hover. All surfaces increase in brightness slightly when hovered. If the surface can be interacted with, this effect should be applied.
 
 ### Embossed
 
