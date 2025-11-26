@@ -22,7 +22,7 @@ Forward slashes are automatically trimmed from the input, then a forward slash i
 
 ### Everything else
 
-Otherwise, your remote machine's default shell will be given your input from the terminal.
+Otherwise, your remote machine's default shell will receive your input from the terminal.
 
 ## Missing features
 
