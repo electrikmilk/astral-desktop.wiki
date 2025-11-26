@@ -8,7 +8,9 @@ It almost entirely passes through your input to your remote machine's shell, oth
 
 Keep in mind, this makes this application very sensitive and is a reminder why Astral should always be kept behind a secure portal.
 
-## Changing the working directory
+## Features
+
+### Changing the working directory
 
 The Unix `cd` command conventions are currently used.
 
@@ -18,11 +20,11 @@ cd Users/me
 
 Forward slashes are automatically trimmed from the input, then a forward slash is prepended. This is currently done for the best compatibility with systems. Until support for multiple platforms is added, we shouldn't assume we are always working from the current user's home directory, as, depending on the system, that may be in `/home/`, `/Users/`, etc.
 
+### Everything else
+
+Otherwise, your remote machine's default shell will be given your input from the terminal.
+
 ## Missing features
 
 - [ ] ANSI escape sequence formatting
 - [ ] Windows & Linux specific prefix (current user, machine name, shell name). This should work on Unix-based systems, but hasn't been tested on anything other than macOS, which is BSD-based.
-
-## Everything else
-
-Otherwise, your remote machine's default shell will be given your input from the terminal.
