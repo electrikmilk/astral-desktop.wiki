@@ -1,5 +1,3 @@
-# Terminal
-
 <img width="624" height="513" alt="Screenshot 2025-11-26 at 15 51 05" src="https://github.com/user-attachments/assets/ea159ce1-e733-432a-9fd7-df6857b03389" />
 
 Astral's terminal application is an HTML5 Canvas-based terminal emulator.
@@ -23,6 +21,10 @@ Forward slashes are automatically trimmed from the input, then a forward slash i
 ### Everything else
 
 Otherwise, your remote machine's default shell will receive your input from the terminal.
+
+Running `ls`:
+
+<img alt="`ls` command example" src="https://github.com/user-attachments/assets/0e4ac84f-ae26-4d17-b5e5-a966891c0a10" />
 
 ## Missing features
 
