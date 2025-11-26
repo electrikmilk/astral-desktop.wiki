@@ -1,1 +1,1 @@
-Welcome to the astral-desktop wiki!
+Welcome to the Astral 🪐 wiki!
