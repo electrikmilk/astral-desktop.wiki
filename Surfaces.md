@@ -1,4 +1,4 @@
-Almost all of the UI containers are made of surfaces. Surfaces are pieces of frosted glass with semi-transparent borders with colors which a gradient from light to dark from top to bottom, with each border more transparent than the last.
+Almost all of the UI containers are made of surfaces. Surfaces are pieces of frosted glass with semi-transparent borders with colors which gradient from light to dark from top to bottom, with each border more transparent than the last.
 
 This primarily takes advantage of the colored blobs, which then give a sort of shine to the various containers as they run through their transparent borders.
 
