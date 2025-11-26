@@ -4,7 +4,7 @@ It first tries to discover if it can connect to an Astral backend installed on t
 
 <img alt="Screenshot 2025-11-24 at 14 28 30" src="https://github.com/user-attachments/assets/5416d640-e459-4919-b767-cc55a148b8a4" />
 
-Once it does, the UI reacts and changes the background and icon for the remote, displaying the connection status it has received.
+Once it does, the UI reacts and changes the icon for the remote, displaying the connection status it has received.
 
 Colorful blobs now fill the background due to the connection status. If there is an error connecting, they turn red.
 
