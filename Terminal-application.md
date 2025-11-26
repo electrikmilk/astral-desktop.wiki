@@ -27,4 +27,4 @@ Otherwise, your remote machine's default shell will receive your input from the 
 ## Missing features
 
 - [ ] ANSI escape sequence formatting
-- [ ] Windows & Linux specific prefix (current user, machine name, shell name). This should work on Unix-based systems, but hasn't been tested on anything other than macOS, which is BSD-based.
+- [ ] Windows & Linux specific prefix (current user, machine name, shell name). This should work on Unix-based systems, but hasn't been tested on anything other than macOS.
