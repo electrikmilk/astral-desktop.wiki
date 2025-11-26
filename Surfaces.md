@@ -8,13 +8,13 @@ This primarily takes advantage of the colored blobs, which then give a sort of s
 
 This is technically something that transitions into a surface, but an element with this class will turn into a surface when hovered, and be embossed when active.
 
-## Effects
-
-Surfaces are rounded and have a shadow by default.
-
 ## Circle
 
 A surface can be curved into a circle.
+
+## Effects
+
+Surfaces are rounded and have a shadow by default.
 
 ### Shine
 
