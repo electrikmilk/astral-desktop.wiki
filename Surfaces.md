@@ -18,7 +18,7 @@ Surfaces are rounded and have a shadow by default.
 
 ### Shine
 
-If the surface contrast (or brightness in dark mode) should change on hover. All surfaces increase in brightness slightly when hovered. If the surface can be interacted with, this effect should be applied.
+Changes the surface contrast (or brightness in dark mode) on hover. All surfaces increase in brightness slightly when hovered. This adds to that effect. If the surface can be interacted with, this effect should be applied.
 
 ### Embossed
 
