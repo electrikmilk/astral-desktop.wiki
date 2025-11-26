@@ -16,6 +16,8 @@ If the system is unable to ping the remote backend, it will clear the desktop vi
 
 <img alt="Screenshot 2025-11-24 at 15 21 31" src="https://github.com/user-attachments/assets/4793f64d-1526-40d3-a1b8-d069aa303711" />
 
+## Desktop
+
 When we click Start, we are greeted with the Astral Desktop, which currently only includes a system menu, clock, and app launcher. The default "wallpaper" is some colored blobs; this will be configurable in the future.
 
 <img alt="Astral desktop" src="https://github.com/user-attachments/assets/3d0b12ba-dcb1-42cb-869d-a8d9e481719e" />
